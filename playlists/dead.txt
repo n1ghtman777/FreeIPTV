@@ -31,8 +31,8 @@
 Документальные	TERRA (1080p)	http://s7.merlive.am/TerraHD/index.m3u8
 Документальные	Tochka.rf (1080p)	http://s7.merlive.am/HDLife/index.m3u8
 Документальные	Top Secret (576p)	http://s7.merlive.am/sovershennosekretno/index.m3u8
-Документальные	viju Explore (576p)	http://46.53.200.153:7777/play/a01i/index.m3u8
-Документальные	viju History (576p)	http://46.53.200.153:7777/play/a01j/index.m3u8
+Документальные	viju Explore (576p)	http://stream.mcquack.net/239/index.m3u8
+Документальные	viju History (576p)	http://178.124.179.122:8080/HistoryHD/index.m3u8
 Документальные	viju+ Planet HD (1080p)	http://stream.mcquack.net/240/index.m3u8
 Кино	Amedia Hit (1080p)	http://stream.mcquack.net/162/index.m3u8
 Кино	Amedia Premium (720p)	http://31.148.48.15/Amedia_Premium_HD/index.m3u8
@@ -62,7 +62,6 @@
 Кино	Kinouzhas (1080p)	http://s7.merlive.am/Kinoujas/index.m3u8
 Кино	Mosfilm Gold Collection (576p)	http://31.222.235.15/mosfilm/index.m3u8
 Кино	Muzhskoe kino (576p)	http://stream.mcquack.net/107/index.m3u8
-Кино	Nash Kinopokaz HD (576p)	http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
 Кино	Nashe HD (576p)	http://stream.mcquack.net/217/index.m3u8
 Кино	Nashe Lubimoe Kino (576p)	http://s7.merlive.am/lubimoekino/index.m3u8
 Кино	Nashe muzhskoe HD (1080p)	http://stream.mcquack.net/362/index.m3u8
@@ -78,12 +77,11 @@
 Кино	Star Cinema (576p)	http://s7.merlive.am/starsinema/index.m3u8
 Кино	START Air (1080p)	http://176.118.197.101/START_AIR/index.m3u8
 Кино	START World (576p)	https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
-Кино	TV 21 International (576p)	http://46.53.200.153:7777/play/TV-21M/index.m3u8
+Кино	TV 21 International (576p)	http://stream.mcquack.net/152/index.m3u8
 Кино	Velvet. Scary (1080p)	https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
-Кино	viju TV1000 (576p)	http://46.53.200.153:7777/play/TV_1000/index.m3u8
-Кино	viju TV1000 novella HD (1080p)	http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
-Кино	viju+ Megahit HD (1080p)	http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
-Кино	viju+ Premiere HD (1080p)	http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8
+Кино	viju TV1000 (576p)	http://stream.mcquack.net/110/index.m3u8
+Кино	viju+ Megahit HD (1080p)	http://stream.mcquack.net/200/index.m3u8
+Кино	viju+ Premiere HD (1080p)	http://stream.mcquack.net/202/index.m3u8
 Классика	BRIDGE Classic (576p)	http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
 Классика	Nostalgia (Russia) (576p)	http://176.118.197.101/Nostalgiya/index.m3u8
 Классика	Velvet. Golden Collection (1080p)	https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8
@@ -96,7 +94,7 @@
 Комедия	KVN TV (576p)	http://178.124.179.122:8080/KVN-TV/index.m3u8
 Комедия	Velvet. Series Hits (1080p)	https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8
 Комедия	Velvet. World Series (1080p)	https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
-Комедия	viju+ Comedy HD (1080p)	http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
+Комедия	viju+ Comedy HD (1080p)	http://stream.mcquack.net/201/index.m3u8
 Кулинария	Food Network (Russia) (1080p)	http://stream.mcquack.net/298/index.m3u8
 Кулинария	Kuhnya (576p)	http://stream.mcquack.net/179/index.m3u8
 Культура	Teatr (576p)	http://31.148.48.15/Sochi_HD/index.m3u8
@@ -121,16 +119,13 @@
 Музыка	BRIDGE Vostok (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
 Музыка	Classic Music (1080p)	http://stream.mcquack.net/312/index.m3u8
 Музыка	Europa Plus TV (1080p)	http://31.148.48.15/Europa_Plus_HD/index.m3u8
-Музыка	Europa Plus TV Belarus (576p)	http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
 Музыка	FON Music (576p)	http://s7.merlive.am/TNTMusic/index.m3u8
-Музыка	Live Music Channel HD (1080p)	http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
 Музыка	MCM Top (Russia) (576p)	http://46.32.176.50/mcmtop/index.m3u8
 Музыка	Mezzo Live (1080p)	http://stream.mcquack.net/276/index.m3u8
 Музыка	Muzyka Live (576p)	http://stream.mcquack.net/303/index.m3u8
 Музыка	o2tv (720p)	http://31.148.48.15/O2_HD/index.m3u8
 Музыка	Radio Shanson (720p) [Not 24/7]	http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
 Музыка	Russian MusicBox (576p)	http://stream.mcquack.net/319/index.m3u8
-Музыка	Shanson TV SD (576p)	http://46.53.200.153:7777/play/Shanson_TV/index.m3u8
 Музыка	Verba (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 Мультфильмы	Cartoon Network CEE Russia (576p)	http://s7.merlive.am/CartoonNetwork/index.m3u8
 Мультфильмы	Detvora+ (1080p)	https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
@@ -144,7 +139,6 @@
 Образование	Doctor (1080p)	http://31.148.48.15/Doktor/index.m3u8
 Образование	English Class (1080p)	http://31.148.48.15/English_club_TV_HD/index.m3u8
 Образование	Kto est kto (576p)	http://s7.merlive.am/ktoestkto/index.m3u8
-Общие	555 (720p)	http://trk555.tv:8888/live
 Общие	Afontovo	https://stream.afontovo.ru/hd.m3u8
 Общие	Channel 4 (Russia) (1080p)	https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
 Общие	Channel One (Russia) (1080p)	http://31.148.48.15/Pervii_kanal_HD/index.m3u8
@@ -164,6 +158,7 @@
 Общие	NTV (Russia) HD (1080p)	http://flussonic.linkintel.ru/ntv/index.m3u8
 Общие	NTV Vitrina (720p)	https://cdn.ntv.ru/vitrina/index.m3u8
 Общие	Perviy Krymskiy (720p)	https://live1.1tvcrimea.ru/1tvcrimea.m3u8
+Общие	Radio Mir (720p)	https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 Общие	Russia-1 HD (1080p)	http://176.118.197.101/RossiyaHD/index.m3u8
 Общие	Simferopol 24	https://simf.1tvcrimea.ru/simferopol24.m3u8
 Общие	Zvezda (1080p)	http://51.158.144.33:2021/zvezda/index.m3u8
@@ -177,7 +172,7 @@
 Путешествия	Glazami Turista (1080p)	http://s7.merlive.am/glazamituristahd/index.m3u8
 Путешествия	Moya stikhiya HD (1080p)	http://stream.mcquack.net/141/index.m3u8
 Путешествия	RTG TV (720p)	http://31.148.48.15/RTG_HD/index.m3u8
-Путешествия	RTG TV HD (1080p)	http://46.53.200.153:7777/play/a00u/index.m3u8
+Путешествия	RTG TV HD (1080p)	http://s7.merlive.am/rtgtv/index.m3u8
 Путешествия	Teleputeshestviya (576p)	http://31.148.48.15/Teleputeshestviya/index.m3u8
 Путешествия	Travel+Adventure (1080p)	http://31.148.48.15/Travel_Adventure_HD/index.m3u8
 Путешествия	Travel+Adventure HD (1080p)	http://77.232.131.211/TravelAdventureHD/index.m3u8
@@ -203,10 +198,9 @@
 Сериалы	Fox Life (576p)	http://stream.mcquack.net/129/index.m3u8
 Сериалы	Mir Seriala (576p)	http://176.118.197.101/MirSeriala/index.m3u8
 Сериалы	NTV Series (576p)	http://s7.merlive.am/NTVSerial/index.m3u8
-Сериалы	Saphire (1080p)	http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
+Сериалы	Saphire (1080p)	http://77.232.131.211/Sapfir/manifest.m3u8
 Сериалы	Velvet. Mentovskiye Serialy (1080p)	https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8
-Сериалы	viju TV1000 romantica HD (1080p)	http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
-Сериалы	viju+ Serial HD (1080p)	http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
+Сериалы	viju+ Serial HD (1080p)	http://stream.mcquack.net/311/index.m3u8
 Спорт	Boks TV (720p)	http://31.148.48.15/Boks_TV/index.m3u8
 Спорт	Extreme Sports Channel (576p)	http://46.32.176.50/extremesport/index.m3u8
 Спорт	KHL (720p)	http://31.148.48.15/KHL_TV/index.m3u8
@@ -218,9 +212,7 @@
 Спорт	Okko Futbol (576p)	http://178.124.179.122:8080/Setanta1/index.m3u8
 Спорт	Okko Prajm Sport (1080p)	http://stream.mcquack.net/493/index.m3u8
 Спорт	Russian Extreme (576p)	http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
-Спорт	Russian Extreme Ultra (1440p)	http://46.53.200.153:7777/play/test_krask1/index.m3u8
 Спорт	Start Triumf (1080p)	https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
-Спорт	viju+ Sport HD (1080p)	http://46.53.200.153:7777/play/a01l/index.m3u8
 Спорт	Vital Drive	https://autopilot.catcast.tv/content/37909/index.m3u8
 Телемагазины	Yuvelirochka (576p)	http://s7.merlive.am/uvelirochka/index.m3u8
 Без категории	Big Planet (576p)	https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
