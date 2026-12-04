@@ -119,6 +119,7 @@
 Музыка	Classic Music (1080p)	http://stream.mcquack.net/312/index.m3u8
 Музыка	Europa Plus TV (1080p)	http://31.148.48.15/Europa_Plus_HD/index.m3u8
 Музыка	FON Music (576p)	http://s7.merlive.am/TNTMusic/index.m3u8
+Музыка	KN Music TV (1080p)	https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 Музыка	MCM Top (Russia) (576p)	http://46.32.176.50/mcmtop/index.m3u8
 Музыка	Mezzo Live (1080p)	http://stream.mcquack.net/276/index.m3u8
 Музыка	Muzyka Live (576p)	http://stream.mcquack.net/303/index.m3u8
@@ -133,6 +134,7 @@
 Новости	Don 24 (1080p)	https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8
 Новости	Legendarnyy 24	https://sevas.1tvcrimea.ru/legendarniy24.m3u8
 Новости	Millet (720p)	https://live1.1tvcrimea.ru/milletlive.m3u8
+Новости	Oplot TV (1080p) [Geo-blocked]	http://31.131.141.195:8000/play/a006/index.m3u8
 Новости	Russia-24 HD (1080p)	http://77.232.131.211/Rossiya24/index.m3u8
 Образование	Doctor (1080p)	http://31.148.48.15/Doktor/index.m3u8
 Образование	English Class (1080p)	http://31.148.48.15/English_club_TV_HD/index.m3u8
@@ -141,6 +143,7 @@
 Общие	Channel 4 (Russia) (1080p)	https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
 Общие	Channel One (Russia) (1080p)	http://31.148.48.15/Pervii_kanal_HD/index.m3u8
 Общие	Channel One (Russia) HD (720p)	https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+Общие	City Eden TV [Not 24/7]	https://cityeden.catcast.tv/content/34246/index.m3u8
 Общие	Gorodskoy telekanal (720p)	https://gtk.tv/hls/gtyar.m3u8
 Общие	KTOKUDA (576p)	http://s7.merlive.am/ktokuda/index.m3u8
 Общие	Kuban 24 (480p) [Geo-blocked]	http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
@@ -181,6 +184,7 @@
 Развлекательные	Fox (Russia) (576p)	http://stream.mcquack.net/182/index.m3u8
 Развлекательные	Friday! International Kazakhstan (576p)	https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv
 Развлекательные	India (576p)	https://fs.uplink.kz/india/mono.m3u8?token=onlinetv
+Развлекательные	Klukva TV (1080p)	https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
 Развлекательные	Poehali! (1080p)	http://31.148.48.15/Poehali/index.m3u8
 Развлекательные	Subbota! HD (1080p)	http://stream.mcquack.net/269/index.m3u8
 Развлекательные	TNT (Russia) HD (1080p)	http://45.153.24.78/TNT/index.m3u8
@@ -209,6 +213,7 @@
 Спорт	Okko Futbol (576p)	http://178.124.179.122:8080/Setanta1/index.m3u8
 Спорт	Okko Prajm Sport (1080p)	http://stream.mcquack.net/493/index.m3u8
 Спорт	Russian Extreme (576p)	http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
+Спорт	Sportivnyy (1080p)	https://live-3.otcnet.ru/sportivny/index.m3u8
 Спорт	Start Triumf (1080p)	https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 Спорт	Vital Drive	https://autopilot.catcast.tv/content/37909/index.m3u8
 Телемагазины	Yuvelirochka (576p)	http://s7.merlive.am/uvelirochka/index.m3u8
@@ -229,6 +234,7 @@
 Без категории	Tochka otryva (576p)	http://s7.merlive.am/tochkaotriva/index.m3u8
 Без категории	Tochka TV (576p)	http://31.148.48.15/Tochka_TV/index.m3u8
 Без категории	Travel Channel (Russia) (1080p)	http://stream.mcquack.net/231/index.m3u8
+Без категории	TV PRO	http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 Без категории	TVK (Russia) (576p)	https://air.tvk6.ru/tvk24/playlist.m3u8
 Без категории	Unknown Russia (1080p)	https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 Без категории	Usadba (576p)	http://stream.mcquack.net/211/index.m3u8
