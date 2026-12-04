@@ -5,10 +5,9 @@
 Детские	Mama (576p)	http://flussonic.linkintel.ru/mama/index.m3u8
 Детские	Mini Disco (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1c3190affe00013a80ac/720p.m3u8
 Детские	Mult (1080p)	http://31.148.48.15/Mult_HD/index.m3u8
-Детские	Mult HD (576p)	http://s7.merlive.am/Mult/index.m3u8
 Детские	Mult i muzyka (576p)	http://stream.mcquack.net/82/index.m3u8
 Детские	Mult International (576p)	https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv
-Детские	Nickelodeon (Russia) (576p)	http://s7.merlive.am/Nickelodeon/index.m3u8
+Детские	Nickelodeon (Russia) (576p)	http://stream.mcquack.net/443/index.m3u8
 Детские	O! (576p)	http://stream.mcquack.net/60/index.m3u8
 Детские	O! International (720p)	http://88.212.15.50/live/test_telekanal_o/playlist.m3u8
 Детские	Radost Moya (576p)	http://31.148.48.15/Radost_moya/index.m3u8
@@ -127,7 +126,6 @@
 Музыка	Radio Shanson (720p) [Not 24/7]	http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
 Музыка	Russian MusicBox (576p)	http://stream.mcquack.net/319/index.m3u8
 Музыка	Verba (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
-Мультфильмы	Cartoon Network CEE Russia (576p)	http://s7.merlive.am/CartoonNetwork/index.m3u8
 Мультфильмы	Detvora+ (1080p)	https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 Мультфильмы	FAN (1080p)	http://31.148.48.15/Fan/index.m3u8
 Мультфильмы	Solnce (576p)	http://31.148.48.15/Solnce/index.m3u8
@@ -158,7 +156,6 @@
 Общие	NTV (Russia) HD (1080p)	http://flussonic.linkintel.ru/ntv/index.m3u8
 Общие	NTV Vitrina (720p)	https://cdn.ntv.ru/vitrina/index.m3u8
 Общие	Perviy Krymskiy (720p)	https://live1.1tvcrimea.ru/1tvcrimea.m3u8
-Общие	Radio Mir (720p)	https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 Общие	Russia-1 HD (1080p)	http://176.118.197.101/RossiyaHD/index.m3u8
 Общие	Simferopol 24	https://simf.1tvcrimea.ru/simferopol24.m3u8
 Общие	Zvezda (1080p)	http://51.158.144.33:2021/zvezda/index.m3u8
