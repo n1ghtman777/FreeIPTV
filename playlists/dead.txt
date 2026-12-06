@@ -75,6 +75,7 @@
 Кино	Star Cinema (576p)	http://s7.merlive.am/starsinema/index.m3u8
 Кино	START Air (1080p)	http://176.118.197.101/START_AIR/index.m3u8
 Кино	START World (576p)	https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
+Кино	TV 21 (576p)	http://178.134.1.158:8081/TVXXI/index.m3u8
 Кино	TV 21 International (576p)	http://stream.mcquack.net/152/index.m3u8
 Кино	Velvet. Scary (1080p)	https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
 Кино	viju TV1000 (576p)	http://stream.mcquack.net/110/index.m3u8
@@ -137,12 +138,12 @@
 Образование	Doctor (1080p)	http://31.148.48.15/Doktor/index.m3u8
 Образование	English Class (1080p)	http://31.148.48.15/English_club_TV_HD/index.m3u8
 Образование	Kto est kto (576p)	http://s7.merlive.am/ktoestkto/index.m3u8
-Общие	555 (720p)	http://trk555.tv:8888/live
 Общие	Afontovo	https://stream.afontovo.ru/hd.m3u8
 Общие	Channel 4 (Russia) (1080p)	https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
 Общие	Channel One (Russia) (1080p)	http://31.148.48.15/Pervii_kanal_HD/index.m3u8
 Общие	Channel One (Russia) HD (720p)	https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 Общие	Gorodskoy telekanal (720p)	https://gtk.tv/hls/gtyar.m3u8
+Общие	Kongress TV (1080p)	https://live-3.otcnet.ru/congresstv/index.m3u8
 Общие	KTOKUDA (576p)	http://s7.merlive.am/ktokuda/index.m3u8
 Общие	Kuban 24 (480p) [Geo-blocked]	http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 Общие	LDPR TV (1080p)	http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
@@ -227,10 +228,12 @@
 Без категории	Sarafan (576p)	http://s7.merlive.am/Sarafan/index.m3u8
 Без категории	Seven (576p)	http://31.148.48.15/7TV/index.m3u8
 Без категории	Solovyov Live (1080p)	https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8
+Без категории	TNV-Tatarstan (720p)	https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
 Без категории	Tochka otryva (576p)	http://s7.merlive.am/tochkaotriva/index.m3u8
 Без категории	Tochka TV (576p)	http://31.148.48.15/Tochka_TV/index.m3u8
 Без категории	Travel Channel (Russia) (1080p)	http://stream.mcquack.net/231/index.m3u8
 Без категории	TVK (Russia) (576p)	https://air.tvk6.ru/tvk24/playlist.m3u8
+Без категории	Univer TV (1080p)	https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 Без категории	Unknown Russia (1080p)	https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 Без категории	Usadba (576p)	http://stream.mcquack.net/211/index.m3u8
 Без категории	V mire zhivotnykh (1080p)	http://stream.mcquack.net/241/index.m3u8
