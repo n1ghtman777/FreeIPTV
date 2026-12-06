@@ -75,7 +75,6 @@
 Кино	Star Cinema (576p)	http://s7.merlive.am/starsinema/index.m3u8
 Кино	START Air (1080p)	http://176.118.197.101/START_AIR/index.m3u8
 Кино	START World (576p)	https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
-Кино	TV 21 (576p)	http://178.134.1.158:8081/TVXXI/index.m3u8
 Кино	TV 21 International (576p)	http://stream.mcquack.net/152/index.m3u8
 Кино	Velvet. Scary (1080p)	https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
 Кино	viju TV1000 (576p)	http://stream.mcquack.net/110/index.m3u8
@@ -119,7 +118,6 @@
 Музыка	Classic Music (1080p)	http://stream.mcquack.net/312/index.m3u8
 Музыка	Europa Plus TV (1080p)	http://31.148.48.15/Europa_Plus_HD/index.m3u8
 Музыка	FON Music (576p)	http://s7.merlive.am/TNTMusic/index.m3u8
-Музыка	KN Music TV (1080p)	https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 Музыка	MCM Top (Russia) (576p)	http://46.32.176.50/mcmtop/index.m3u8
 Музыка	Mezzo Live (1080p)	http://stream.mcquack.net/276/index.m3u8
 Музыка	Muzyka Live (576p)	http://stream.mcquack.net/303/index.m3u8
@@ -143,7 +141,6 @@
 Общие	Channel One (Russia) (1080p)	http://31.148.48.15/Pervii_kanal_HD/index.m3u8
 Общие	Channel One (Russia) HD (720p)	https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 Общие	Gorodskoy telekanal (720p)	https://gtk.tv/hls/gtyar.m3u8
-Общие	Kongress TV (1080p)	https://live-3.otcnet.ru/congresstv/index.m3u8
 Общие	KTOKUDA (576p)	http://s7.merlive.am/ktokuda/index.m3u8
 Общие	Kuban 24 (480p) [Geo-blocked]	http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 Общие	LDPR TV (1080p)	http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
