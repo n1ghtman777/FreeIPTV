@@ -1,6 +1,7 @@
+Авто	Auto Plus (576p)	http://31.148.48.15/Avto_Plus/index.m3u8
 Авто	Avto24 (576p)	https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
-Авто	City Eden AutoGid [Not 24/7]	https://cityeden.catcast.tv/content/47515/index.m3u8
 Детские	Ani (576p)	http://46.32.176.50/anitv/index.m3u8
+Детские	Gulli Girl (576p)	http://flussonic.linkintel.ru/gulli_girl/index.m3u8
 Детские	Mama (576p)	http://flussonic.linkintel.ru/mama/index.m3u8
 Детские	Mini Disco (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1c3190affe00013a80ac/720p.m3u8
 Детские	Mult (1080p)	http://31.148.48.15/Mult_HD/index.m3u8
@@ -9,10 +10,12 @@
 Детские	O! International (720p)	http://88.212.15.50/live/test_telekanal_o/playlist.m3u8
 Детские	Radost Moya (576p)	http://31.148.48.15/Radost_moya/index.m3u8
 Детские	RU.TV Kids (720p)	https://rutvkids.ru/live/efir/index.m3u8
+Детские	Ryzhiy (576p)	http://31.148.48.15/Rizhiy/index.m3u8
 Детские	STS kids (1080p)	http://31.148.48.15/STS_Kids_HD/index.m3u8
 Детские	SuperGeroi (1080p)	http://31.148.48.15/Malish_TV/index.m3u8
 Детские	TiJi (576p)	http://flussonic.linkintel.ru/tiji/index.m3u8
 Детские	Unikum (576p)	http://31.148.48.15/Detskiy/index.m3u8
+Детские	V gostyakh u skazki (576p)	https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
 Документальные	365 days TV (576p)	https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 Документальные	DocuBox Russia	http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
 Документальные	Istoriya (576p)	https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
@@ -23,15 +26,12 @@
 Документальные	TERRA (720p)	http://31.148.48.15/Terra_HD/index.m3u8
 Документальные	viju Explore (576p)	https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv
 Документальные	viju History (576p)	http://178.124.179.122:8080/HistoryHD/index.m3u8
+Документальные	viju Nature (576p)	https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv
 Кино	Amedia Hit (720p)	http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 Кино	Amedia Premium (720p)	http://31.148.48.15/Amedia_Premium_HD/index.m3u8
-Кино	City Eden KinoArt [Not 24/7]	https://cityeden.catcast.tv/content/38398/index.m3u8
-Кино	City Eden KinoDetektiv [Not 24/7]	https://cityeden.catcast.tv/content/41327/index.m3u8
-Кино	City Eden KinoDrama [Not 24/7]	https://cityeden.catcast.tv/content/45269/index.m3u8
-Кино	City Eden KinoFantastika [Not 24/7]	https://cityeden.catcast.tv/content/45268/index.m3u8
-Кино	City Eden KinoKomediya [Not 24/7]	https://cityeden.catcast.tv/content/41331/index.m3u8
+Кино	Cinema (Russia) (576p)	http://flussonic.linkintel.ru/cinema/index.m3u8
 Кино	City Eden KinoSemya [Not 24/7]	https://v2.catcast.tv/content/38128/index.m3u8
-Кино	Detskoe kino [Not 24/7]	https://autopilot.catcast.tv/content/38720/index.m3u8
+Кино	Dom kino (576p)	http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 Кино	Dom kino International (576p)	https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv
 Кино	Dom kino Premium (1080p)	http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
 Кино	Dom kino Premium HD (1080p)	https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv
@@ -43,13 +43,17 @@
 Кино	Kino 24 (720p)	http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
 Кино	Kino TV (720p)	http://31.148.48.15/Kino_TV_HD/index.m3u8
 Кино	Kino TV HD (1080p)	http://176.118.197.101/KinoTvHD/playlist.m3u8
+Кино	KinoHit (576p)	https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv
+Кино	Kinopokaz (576p)	http://31.148.48.15/Kinopokaz/index.m3u8
 Кино	Kinopremyera (1080p)	https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
 Кино	KinoSat (576p)	http://31.148.48.15/Kineko/index.m3u8
 Кино	Kinosemja (576p)	https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv
+Кино	Kinosvidanie (576p)	https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv
 Кино	Kinouzhas (576p)	https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
 Кино	Mosfilm Gold Collection (576p)	http://31.222.235.15/mosfilm/index.m3u8
 Кино	Muzhskoe kino (576p)	https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
 Кино	Patriot (720p)	https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
+Кино	Rodnoe Kino (576p)	http://31.148.48.15/Rodnoe_kino/index.m3u8
 Кино	Russkiy Bestseller (576p)	http://31.148.48.15/Russkiy_Bestseller/index.m3u8
 Кино	Russkiy Detektiv (576p)	http://31.148.48.15/Russkiy_Detektiv/index.m3u8
 Кино	Russkiy Illusion (576p)	http://31.148.48.15/Russkiy_illusion/index.m3u8
@@ -58,8 +62,11 @@
 Кино	START World (576p)	https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
 Кино	Velvet. Scary (1080p)	https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
 Кино	viju TV1000 (576p)	https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
+Кино	viju TV1000 action (576p)	https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
+Кино	viju TV1000 russkoe (576p)	https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 Классика	BRIDGE Classic (576p)	https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 Классика	Nostalgia (Russia) (576p)	http://176.118.197.101/Nostalgiya/index.m3u8
+Классика	Retro (576p)	http://176.118.197.101/Retro/index.m3u8
 Классика	Velvet. Golden Collection (1080p)	https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8
 Классика	Velvet. Sovetskoe Kino (1080p)	https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8
 Комедия	alpha Cinema (1080p)	https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
@@ -68,14 +75,13 @@
 Комедия	KVN TV (576p)	http://178.124.179.122:8080/KVN-TV/index.m3u8
 Комедия	Velvet. Series Hits (1080p)	https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8
 Комедия	Velvet. World Series (1080p)	https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
-Кулинария	City Eden Recepty Gurmana [Not 24/7]	https://cityeden.catcast.tv/content/47516/index.m3u8
 Культура	Russia-K (576p)	http://31.148.5.241/kanal_6/index.m3u8
 Культура	Teatr (576p)	http://31.148.48.15/Sochi_HD/index.m3u8
-Лайфстайл	City Eden MedZdrav [Not 24/7]	https://cityeden.catcast.tv/content/47519/index.m3u8
 Лайфстайл	Domashnie Zhivotnye (576p)	https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
 Лайфстайл	Domashniy (576p)	http://31.148.5.241/kanal_14/index.m3u8
 Лайфстайл	Fashion&LifeStyle (1080p)	http://31.148.48.15/Fashion_One_HD/index.m3u8
 Лайфстайл	NTV Style (576p)	https://cdn.ntv.ru/th_style/playlist.m3u8
+Лайфстайл	Zdorovoe TV (576p)	http://31.148.48.15/Zdorovoe_TV/index.m3u8
 Лайфстайл	Zhivi! (1080p)	http://31.148.48.15/Zhivi/index.m3u8
 Музыка	15+ Music (1080p)	https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8
 Музыка	1HD Music Television (1080p)	http://176.118.197.101/1HD/index.m3u8
@@ -88,13 +94,11 @@
 Музыка	BRIDGE Soul (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8
 Музыка	BRIDGE Symphony (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
 Музыка	BRIDGE Vostok (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
-Музыка	City Eden Birma Play [Not 24/7]	https://cityeden.catcast.tv/content/34364/index.m3u8
-Музыка	City Eden Classic Music [Not 24/7]	https://cityeden.catcast.tv/content/47400/index.m3u8
-Музыка	City Eden Play [Not 24/7]	https://cityeden.catcast.tv/content/34100/index.m3u8
-Музыка	City Eden Sirtaki TV [Not 24/7]	https://cityeden.catcast.tv/content/46421/index.m3u8
 Музыка	Europa Plus TV (1080p)	http://31.148.48.15/Europa_Plus_HD/index.m3u8
 Музыка	KN Music TV (1080p)	https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 Музыка	MCM Top (Russia) (576p)	http://46.32.176.50/mcmtop/index.m3u8
+Музыка	Muz-TV (576p)	http://31.148.5.241/kanal_20/index.m3u8
+Музыка	Muzyka Pervogo (576p)	http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
 Музыка	o2tv (720p)	http://31.148.48.15/O2_HD/index.m3u8
 Музыка	Radio Shanson (720p) [Not 24/7]	http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
 Музыка	SONGTV Russia	https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
@@ -107,6 +111,7 @@
 Новости	Legendarnyy 24	https://sevas.1tvcrimea.ru/legendarniy24.m3u8
 Новости	Millet (720p)	https://live1.1tvcrimea.ru/milletlive.m3u8
 Новости	Russia-24 HD (1080p)	http://77.232.131.211/Rossiya24/index.m3u8
+Образование	Da Vinci (576p)	https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
 Образование	Doctor (1080p)	http://31.148.48.15/Doktor/index.m3u8
 Образование	English Class (1080p)	http://31.148.48.15/English_club_TV_HD/index.m3u8
 Образование	Kto est kto (576p)	http://31.148.48.15/Kto_est_kto/index.m3u8
@@ -122,6 +127,7 @@
 Общие	Mir +2 (540p) [Not 24/7]	http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8
 Общие	Mir +4 (576p)	http://31.148.48.15/Mir/index.m3u8
 Общие	Mir +7 (540p)	http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
+Общие	NTV (Russia) (576p)	http://31.148.5.241/kanal_4/index.m3u8
 Общие	NTV (Russia) +1 (576p)	https://cdn.ntv.ru/ntv1/playlist.m3u8
 Общие	NTV (Russia) +2 (576p)	https://cdn.ntv.ru/ntv2/playlist.m3u8
 Общие	NTV (Russia) +4 (576p)	https://cdn.ntv.ru/ntv4/playlist.m3u8
@@ -172,12 +178,14 @@
 Спорт	Okko Futbol (576p)	http://178.124.179.122:8080/Setanta1/index.m3u8
 Спорт	Russian Extreme (576p)	http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
 Спорт	Start Triumf (1080p)	https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
+Спорт	viju+ Sport (576p)	http://31.148.5.241/Viasat_Sport/index.m3u8
 Спорт	Vital Drive	https://autopilot.catcast.tv/content/37909/index.m3u8
 Без категории	Big Planet (576p)	https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
 Без категории	Bober (576p)	http://88.212.15.50/live/test_bober/playlist.m3u8
 Без категории	Lapki Live (576p)	https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
 Без категории	like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Music",Mezzo Live	http://45.84.187.172:3001/udp/239.10.10.76:5000
 Без категории	NTV Law (576p)	https://cdn.ntv.ru/th_pravo/playlist.m3u8
+Без категории	NTV Sledstviye veli (1080p) [Geo-blocked]	https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
 Без категории	Pro Lyubov (1080p)	http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
 Без категории	Rus (576p)	http://31.148.5.241/kanal_21/index.m3u8
 Без категории	RZD TV (1080p) [Geo-blocked]	http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
@@ -185,10 +193,12 @@
 Без категории	Sarafan (576p)	http://31.148.48.15/Sarafan/index.m3u8
 Без категории	Seven (576p)	http://31.148.48.15/7TV/index.m3u8
 Без категории	Solovyov Live (1080p)	https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8
+Без категории	TNV-Planet (576p)	https://fs.uplink.kz/tnv/mono.m3u8?token=onlinetv
 Без категории	Tochka otryva (576p)	https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv
 Без категории	Tochka TV (576p)	http://31.148.48.15/Tochka_TV/index.m3u8
 Без категории	TV Centr (576p)	http://31.148.5.241/kanal_10/index.m3u8
 Без категории	TVK (Russia) (576p)	https://air.tvk6.ru/tvk24/playlist.m3u8
 Без категории	Unknown Russia (1080p)	https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+Без категории	Zhivaya Planeta (576p)	http://31.148.48.15/Zhivaya_Planeta/index.m3u8
 Без категории	Zoo TV (576p)	http://31.148.48.15/Zoo_TV/index.m3u8
 Без категории	Zoopark (576p)	https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv
