@@ -82,7 +82,6 @@
 Лайфстайл	Domashniy (576p)	http://31.148.5.241/kanal_14/index.m3u8
 Лайфстайл	Fashion&LifeStyle (1080p)	http://31.148.48.15/Fashion_One_HD/index.m3u8
 Лайфстайл	NTV Style (576p)	https://cdn.ntv.ru/th_style/playlist.m3u8
-Лайфстайл	Otkritiy mir. Zdorove (576p)	https://v4.proofix.ru/0mir/index.m3u8
 Лайфстайл	Zdorovoe TV (576p)	http://31.148.48.15/Zdorovoe_TV/index.m3u8
 Лайфстайл	Zhivi! (1080p)	http://31.148.48.15/Zhivi/index.m3u8
 Музыка	15+ Music (1080p)	https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8
