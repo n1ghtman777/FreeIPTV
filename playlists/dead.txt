@@ -1,6 +1,5 @@
 Авто	Auto Plus (576p)	http://31.148.48.15/Avto_Plus/index.m3u8
 Авто	Avto24 (576p)	https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
-Авто	City Eden AutoGid [Not 24/7]	https://cityeden.catcast.tv/content/47515/index.m3u8
 Детские	Ani (576p)	http://46.32.176.50/anitv/index.m3u8
 Детские	Gulli Girl (576p)	http://flussonic.linkintel.ru/gulli_girl/index.m3u8
 Детские	Mama (576p)	http://flussonic.linkintel.ru/mama/index.m3u8
@@ -18,7 +17,6 @@
 Детские	Unikum (576p)	http://31.148.48.15/Detskiy/index.m3u8
 Детские	V gostyakh u skazki (576p)	https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
 Документальные	365 days TV (576p)	https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
-Документальные	City Eden KinoDok [Not 24/7]	https://cityeden.catcast.tv/content/38354/index.m3u8
 Документальные	DocuBox Russia	http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
 Документальные	Istoriya (576p)	https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
 Документальные	National Geographic (Russia) (1080p)	http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
@@ -32,15 +30,7 @@
 Кино	Amedia Hit (720p)	http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 Кино	Amedia Premium (720p)	http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 Кино	Cinema (Russia) (576p)	http://flussonic.linkintel.ru/cinema/index.m3u8
-Кино	City Eden KinoAction [Not 24/7]	https://cityeden.catcast.tv/content/41333/index.m3u8
-Кино	City Eden KinoArt [Not 24/7]	https://cityeden.catcast.tv/content/38398/index.m3u8
-Кино	City Eden KinoAsia [Not 24/7]	https://cityeden.catcast.tv/content/34393/index.m3u8
-Кино	City Eden KinoDetektiv [Not 24/7]	https://cityeden.catcast.tv/content/41327/index.m3u8
-Кино	City Eden KinoDrama [Not 24/7]	https://cityeden.catcast.tv/content/45269/index.m3u8
-Кино	City Eden KinoFantastika [Not 24/7]	https://cityeden.catcast.tv/content/45268/index.m3u8
 Кино	City Eden KinoKlassika [Not 24/7]	https://cityeden.catcast.tv/content/34185/index.m3u8
-Кино	City Eden KinoKomediya [Not 24/7]	https://cityeden.catcast.tv/content/41331/index.m3u8
-Кино	City Eden KinoMistika [Not 24/7]	https://cityeden.catcast.tv/content/40783/index.m3u8
 Кино	City Eden KinoSemya [Not 24/7]	https://v2.catcast.tv/content/38128/index.m3u8
 Кино	Dom kino (576p)	http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 Кино	Dom kino International (576p)	https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv
@@ -86,10 +76,8 @@
 Комедия	KVN TV (576p)	http://178.124.179.122:8080/KVN-TV/index.m3u8
 Комедия	Velvet. Series Hits (1080p)	https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8
 Комедия	Velvet. World Series (1080p)	https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
-Кулинария	City Eden Recepty Gurmana [Not 24/7]	https://cityeden.catcast.tv/content/47516/index.m3u8
 Культура	Russia-K (576p)	http://31.148.5.241/kanal_6/index.m3u8
 Культура	Teatr (576p)	http://31.148.48.15/Sochi_HD/index.m3u8
-Лайфстайл	City Eden MedZdrav [Not 24/7]	https://cityeden.catcast.tv/content/47519/index.m3u8
 Лайфстайл	Domashnie Zhivotnye (576p)	https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
 Лайфстайл	Domashniy (576p)	http://31.148.5.241/kanal_14/index.m3u8
 Лайфстайл	Fashion&LifeStyle (1080p)	http://31.148.48.15/Fashion_One_HD/index.m3u8
@@ -108,10 +96,6 @@
 Музыка	BRIDGE Soul (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8
 Музыка	BRIDGE Symphony (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
 Музыка	BRIDGE Vostok (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
-Музыка	City Eden Birma Play [Not 24/7]	https://cityeden.catcast.tv/content/34364/index.m3u8
-Музыка	City Eden Classic Music [Not 24/7]	https://cityeden.catcast.tv/content/47400/index.m3u8
-Музыка	City Eden Play [Not 24/7]	https://cityeden.catcast.tv/content/34100/index.m3u8
-Музыка	City Eden Sirtaki TV [Not 24/7]	https://cityeden.catcast.tv/content/46421/index.m3u8
 Музыка	Europa Plus TV (1080p)	http://31.148.48.15/Europa_Plus_HD/index.m3u8
 Музыка	KN Music TV (1080p)	https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 Музыка	MCM Top (Russia) (576p)	http://46.32.176.50/mcmtop/index.m3u8
@@ -219,6 +203,7 @@
 Без категории	Tochka TV (576p)	http://31.148.48.15/Tochka_TV/index.m3u8
 Без категории	TV Centr (576p)	http://31.148.5.241/kanal_10/index.m3u8
 Без категории	TVK (Russia) (576p)	https://air.tvk6.ru/tvk24/playlist.m3u8
+Без категории	Univer TV (1080p)	https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 Без категории	Unknown Russia (1080p)	https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 Без категории	Zhivaya Planeta (576p)	http://31.148.48.15/Zhivaya_Planeta/index.m3u8
 Без категории	Zoo TV (576p)	http://31.148.48.15/Zoo_TV/index.m3u8
