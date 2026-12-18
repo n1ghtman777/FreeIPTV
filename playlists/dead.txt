@@ -189,7 +189,6 @@
 Без категории	Lapki Live (576p)	https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
 Без категории	like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Music",Mezzo Live	http://45.84.187.172:3001/udp/239.10.10.76:5000
 Без категории	like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)" group-title="General",Rossiya 1 Vainah (576i)	https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
-Без категории	like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",RTVi (576p)	https://shift03.isp.bg/RTVi/index.m3u8
 Без категории	NTV Law (576p)	https://cdn.ntv.ru/th_pravo/playlist.m3u8
 Без категории	Pro Lyubov (1080p)	http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
 Без категории	Rus (576p)	http://31.148.5.241/kanal_21/index.m3u8
