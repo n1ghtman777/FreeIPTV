@@ -1,6 +1,8 @@
 Авто	Auto Plus (576p)	http://31.148.48.15/Avto_Plus/index.m3u8
 Авто	Avto24 (576p)	https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
 Авто	City Eden AutoGid [Not 24/7]	https://cityeden.catcast.tv/content/47515/index.m3u8
+Бизнес	Pro Business (720p)	https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
+Бизнес	RBK-TV (1080p)	http://online-video.rbc.ru/online2/rbctv.m3u8
 Детские	Ani (576p)	http://46.32.176.50/anitv/index.m3u8
 Детские	Gulli Girl (576p)	http://flussonic.linkintel.ru/gulli_girl/index.m3u8
 Детские	Mama (576p)	http://flussonic.linkintel.ru/mama/index.m3u8
@@ -55,6 +57,7 @@
 Кино	Kino TV (720p)	http://31.148.48.15/Kino_TV_HD/index.m3u8
 Кино	Kino TV HD (1080p)	http://176.118.197.101/KinoTvHD/playlist.m3u8
 Кино	KinoHit (576p)	https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv
+Кино	Kinomix (576p)	http://93.170.254.17/Kinomiks/index.m3u8
 Кино	Kinopokaz (576p)	http://31.148.48.15/Kinopokaz/index.m3u8
 Кино	Kinopremyera (1080p)	https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
 Кино	KinoSat (576p)	http://31.148.48.15/Kineko/index.m3u8
@@ -125,8 +128,11 @@
 Мультфильмы	Solnce (576p)	http://31.148.48.15/Solnce/index.m3u8
 Наука	.sci-fi (576p)	http://31.148.48.15/SONY_SCI_FI/index.m3u8
 Новости	Don 24 (1080p)	https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8
+Новости	Govorit Moskva (720p)	https://video.govoritmoskva.ru/rufm/index.m3u8
 Новости	Legendarnyy 24	https://sevas.1tvcrimea.ru/legendarniy24.m3u8
 Новости	Millet (720p)	https://live1.1tvcrimea.ru/milletlive.m3u8
+Новости	Novorossiya TV (1080p) [Geo-blocked]	http://31.131.139.253:9002/novoros/index.m3u8
+Новости	Oplot TV (1080p) [Geo-blocked]	http://31.131.139.253:9002/oplot_hd/index.m3u8
 Новости	Russia-24 HD (1080p)	http://77.232.131.211/Rossiya24/index.m3u8
 Образование	Da Vinci (576p)	https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
 Образование	Doctor (1080p)	http://31.148.48.15/Doktor/index.m3u8
@@ -139,7 +145,6 @@
 Общие	Channel One (Russia) HD (720p)	https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 Общие	City Eden TV [Not 24/7]	https://cityeden.catcast.tv/content/34246/index.m3u8
 Общие	Gorodskoy telekanal (720p)	https://gtk.tv/hls/gtyar.m3u8
-Общие	Kongress TV (1080p)	https://live-3.otcnet.ru/congresstv/index.m3u8
 Общие	Kuban 24 (480p) [Geo-blocked]	http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 Общие	LDPR TV (1080p)	http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
 Общие	LenTV24	https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
@@ -177,6 +182,7 @@
 Развлекательные	TNT4 (576p)	http://176.118.197.101/TNT4/index.m3u8
 Развлекательные	TV-3 (576p)	http://31.148.5.241/kanal_15/index.m3u8
 Развлекательные	TV-3 Belarus (576p)	http://178.124.179.122:8080/TB-3/index.m3u8
+Религия	3ABN Russia (720p)	https://hls.tv.3angels.ru/stream.m3u8
 Религия	Spas (576p)	http://31.148.5.241/kanal_12/index.m3u8
 Религия	Vera 24	https://5f05e059699ae.streamlock.net/WEB_Vera24/ngrp:Vera24.stream-adaptive/playlist.m3u8
 Семейные	STS (576p)	http://31.148.5.241/kanal_13/index.m3u8
@@ -198,15 +204,17 @@
 Спорт	Match! Ultra (1080p)	http://31.148.5.241/kanal_3/index.m3u8
 Спорт	Okko Futbol (576p)	http://178.124.179.122:8080/Setanta1/index.m3u8
 Спорт	Russian Extreme (576p)	http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
-Спорт	Sportivnyy (1080p)	https://live-3.otcnet.ru/sportivny/index.m3u8
 Спорт	Start Triumf (1080p)	https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 Спорт	viju+ Sport (576p)	http://31.148.5.241/Viasat_Sport/index.m3u8
 Спорт	Vital Drive	https://autopilot.catcast.tv/content/37909/index.m3u8
 Без категории	Big Planet (576p)	https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
 Без категории	Bober (576p)	http://88.212.15.50/live/test_bober/playlist.m3u8
+Без категории	BST (1080p)	http://bst.bratsk.ru/hls/bst2/index.m3u8
 Без категории	Lapki Live (576p)	https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
 Без категории	like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)" group-title="General",Rossiya 1 Vainah (576i)	https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
+Без категории	Mir Belogorya (720p) [Geo-blocked]	http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
 Без категории	NTV Law (576p)	https://cdn.ntv.ru/th_pravo/playlist.m3u8
+Без категории	Oplot 2 (720p) [Geo-blocked]	http://91.224.16.9:7779/Oplot_2/index.m3u8
 Без категории	Pro Lyubov (1080p)	http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
 Без категории	Rus (576p)	http://31.148.5.241/kanal_21/index.m3u8
 Без категории	RZD TV (1080p) [Geo-blocked]	http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
