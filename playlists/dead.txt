@@ -141,7 +141,6 @@
 Семейные	STS (576p)	http://31.148.5.241/kanal_13/index.m3u8
 Семейные	Velvet. European Movies (1080p)	https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8
 Семейные	Velvet. Svaty (1080p)	https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8
-Сериалы	City Eden TeleNovella [Not 24/7]	https://cityeden.catcast.tv/content/46209/index.m3u8
 Сериалы	Mir Seriala (576p)	http://176.118.197.101/MirSeriala/index.m3u8
 Сериалы	NTV Series (576p)	https://cdn.ntv.ru/th_serial/playlist.m3u8
 Сериалы	Saphire (1080p)	http://77.232.131.211/Sapfir/manifest.m3u8
