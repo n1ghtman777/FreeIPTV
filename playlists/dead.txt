@@ -91,7 +91,6 @@
 Музыка	Radio Shanson (720p) [Not 24/7]	http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
 Музыка	SONGTV Russia	https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 Музыка	Verba (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
-Музыка	VIVA Russia (1080p)	https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 Мультфильмы	Detvora+ (1080p)	https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 Мультфильмы	FAN (1080p)	http://31.148.48.15/Fan/index.m3u8
 Мультфильмы	Solnce (576p)	http://31.148.48.15/Solnce/index.m3u8
@@ -144,6 +143,7 @@
 Семейные	STS (576p)	http://176.118.197.101/CTC/index.m3u8
 Семейные	Velvet. European Movies (1080p)	https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8
 Семейные	Velvet. Svaty (1080p)	https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8
+Сериалы	City Eden TeleNovella [Not 24/7]	https://cityeden.catcast.tv/content/46209/index.m3u8
 Сериалы	Mir Seriala (576p)	http://176.118.197.101/MirSeriala/index.m3u8
 Сериалы	NTV Series (576p)	https://cdn.ntv.ru/th_serial/playlist.m3u8
 Сериалы	Saphire (1080p)	http://77.232.131.211/Sapfir/manifest.m3u8
@@ -156,10 +156,10 @@
 Спорт	Match! Igra (720p)	http://31.148.48.15/Match_Igra_HD/index.m3u8
 Спорт	Match! Strana (720p)	http://31.148.48.15/Match_Strana/index.m3u8
 Спорт	Russian Extreme (576p)	http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
+Спорт	Sportivnyy (1080p)	https://live-3.otcnet.ru/sportivny/index.m3u8
 Спорт	Start Triumf (1080p)	https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 Спорт	Vital Drive	https://autopilot.catcast.tv/content/37909/index.m3u8
 Без категории	Bober (576p)	http://88.212.15.50/live/test_bober/playlist.m3u8
-Без категории	BST (1080p)	http://bst.bratsk.ru/hls/bst2/index.m3u8
 Без категории	like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Culture",Russia-K (576p)	https://streaming.televizor-24-tochka.ru/live/9.m3u8
 Без категории	like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",Channel 5 (Russia) (576p)	https://streaming.televizor-24-tochka.ru/live/8.m3u8
 Без категории	like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Lifestyle",Domashniy (576p)	https://streaming.televizor-24-tochka.ru/live/17.m3u8
