@@ -1,6 +1,5 @@
 Авто	Auto Plus (576p)	http://31.148.48.15/Avto_Plus/index.m3u8
 Авто	City Eden AutoGid [Not 24/7]	https://cityeden.catcast.tv/content/47515/index.m3u8
-Бизнес	Pro Business (720p)	https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 Детские	Ani (576p)	http://46.32.176.50/anitv/index.m3u8
 Детские	Gulli Girl (576p)	https://live-3.otcnet.ru/GulliGirl/index.m3u8
 Детские	Mama (576p)	http://31.148.48.15/Mama/index.m3u8
@@ -25,7 +24,6 @@
 Кино	Amedia Hit (720p)	http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 Кино	Amedia Premium (720p)	http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 Кино	Cinema (Russia)	http://catchup.videoline.ru/cinema/playlist.m3u8
-Кино	City Eden KinoAction [Not 24/7]	https://cityeden.catcast.tv/content/41333/index.m3u8
 Кино	City Eden KinoArt [Not 24/7]	https://cityeden.catcast.tv/content/38398/index.m3u8
 Кино	City Eden KinoAsia [Not 24/7]	https://cityeden.catcast.tv/content/34393/index.m3u8
 Кино	City Eden KinoDrama [Not 24/7]	https://cityeden.catcast.tv/content/45269/index.m3u8
@@ -53,6 +51,7 @@
 Кино	Russkiy roman (1080p)	http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
 Кино	START Air (1080p)	http://176.118.197.101/START_AIR/index.m3u8
 Кино	Velvet. Scary (1080p)	https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
+Кино	viju TV1000 action HD (1080p)	http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 Классика	BRIDGE Classic (576p)	http://31.148.48.15/Bridge_TV_Classic/index.m3u8
 Классика	Nostalgia (Russia) (576p)	http://176.118.197.101/Nostalgiya/index.m3u8
 Классика	Retro (576p)	http://176.118.197.101/Retro/index.m3u8
@@ -123,6 +122,7 @@
 Общие	OTR (576p)	http://31.148.48.15/OTR/index.m3u8
 Общие	Perviy Krymskiy (720p)	https://live1.1tvcrimea.ru/1tvcrimea.m3u8
 Общие	REN TV (576p)	http://31.148.48.15/REN-TV/index.m3u8
+Общие	Russia-1 (1080p)	http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 Общие	Russia-1 HD (1080p)	http://176.118.197.101/RossiyaHD/index.m3u8
 Общие	Simferopol 24	https://simf.1tvcrimea.ru/simferopol24.m3u8
 Общие	Zvezda (1080p)	http://51.158.144.33:2021/zvezda/index.m3u8
@@ -157,10 +157,8 @@
 Спорт	Match! Igra (720p)	http://31.148.48.15/Match_Igra_HD/index.m3u8
 Спорт	Match! Strana (720p)	http://31.148.48.15/Match_Strana/index.m3u8
 Спорт	Russian Extreme (576p)	http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
-Спорт	Sportivnyy (1080p)	https://live-3.otcnet.ru/sportivny/index.m3u8
 Спорт	Start Triumf (1080p)	https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 Спорт	Vital Drive	https://autopilot.catcast.tv/content/37909/index.m3u8
-Телемагазины	Magnat (1080p)	https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
 Без категории	Bober (576p)	http://88.212.15.50/live/test_bober/playlist.m3u8
 Без категории	like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Culture",Russia-K (576p)	https://streaming.televizor-24-tochka.ru/live/9.m3u8
 Без категории	like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",Channel 5 (Russia) (576p)	https://streaming.televizor-24-tochka.ru/live/8.m3u8
