@@ -1,5 +1,6 @@
 Авто	Auto Plus (576p)	http://31.148.48.15/Avto_Plus/index.m3u8
 Авто	City Eden AutoGid [Not 24/7]	https://cityeden.catcast.tv/content/47515/index.m3u8
+Бизнес	Pro Business (720p)	https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 Детские	Ani (576p)	http://46.32.176.50/anitv/index.m3u8
 Детские	Gulli Girl (576p)	https://live-3.otcnet.ru/GulliGirl/index.m3u8
 Детские	Mama (576p)	http://31.148.48.15/Mama/index.m3u8
@@ -106,6 +107,7 @@
 Общие	Channel One (Russia) (1080p)	http://31.148.48.15/Pervii_kanal_HD/index.m3u8
 Общие	City Eden TV [Not 24/7]	https://cityeden.catcast.tv/content/34246/index.m3u8
 Общие	Gorodskoy telekanal (720p)	https://gtk.tv/hls/gtyar.m3u8
+Общие	Kongress TV (1080p)	https://live-3.otcnet.ru/congresstv/index.m3u8
 Общие	Kuban 24 (480p) [Geo-blocked]	http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 Общие	LDPR TV (1080p)	http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
 Общие	LenTV24	https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
