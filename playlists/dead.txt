@@ -12,7 +12,7 @@
 Детские	Ryzhiy (576p)	http://31.148.48.15/Rizhiy/index.m3u8
 Детские	STS kids (1080p)	http://31.148.48.15/STS_Kids_HD/index.m3u8
 Детские	SuperGeroi (1080p)	http://31.148.48.15/Malish_TV/index.m3u8
-Детские	TiJi (Russia) (576p)	https://live-3.otcnet.ru/Tiji/index.m3u8
+Детские	TiJi (576p)	https://live-3.otcnet.ru/Tiji/index.m3u8
 Детские	Unikum (576p)	http://31.148.48.15/Detskiy/index.m3u8
 Документальные	365 days TV (576p)	http://31.148.48.15/365_dney/index.m3u8
 Документальные	City Eden KinoDok [Not 24/7]	https://cityeden.catcast.tv/content/38354/index.m3u8
@@ -51,7 +51,6 @@
 Кино	Russkiy roman (1080p)	http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
 Кино	START Air (1080p)	http://176.118.197.101/START_AIR/index.m3u8
 Кино	Velvet. Scary (1080p)	https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
-Кино	viju TV1000 action HD (1080p)	http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 Классика	BRIDGE Classic (576p)	http://31.148.48.15/Bridge_TV_Classic/index.m3u8
 Классика	Nostalgia (Russia) (576p)	http://176.118.197.101/Nostalgiya/index.m3u8
 Классика	Retro (576p)	http://176.118.197.101/Retro/index.m3u8
@@ -122,7 +121,6 @@
 Общие	OTR (576p)	http://31.148.48.15/OTR/index.m3u8
 Общие	Perviy Krymskiy (720p)	https://live1.1tvcrimea.ru/1tvcrimea.m3u8
 Общие	REN TV (576p)	http://31.148.48.15/REN-TV/index.m3u8
-Общие	Russia-1 (1080p)	http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
 Общие	Russia-1 HD (1080p)	http://176.118.197.101/RossiyaHD/index.m3u8
 Общие	Simferopol 24	https://simf.1tvcrimea.ru/simferopol24.m3u8
 Общие	Zvezda (1080p)	http://51.158.144.33:2021/zvezda/index.m3u8
