@@ -65,7 +65,6 @@
 Лайфстайл	City Eden MedZdrav [Not 24/7]	https://cityeden.catcast.tv/content/47519/index.m3u8
 Лайфстайл	Fashion&LifeStyle (1080p)	http://31.148.48.15/Fashion_One_HD/index.m3u8
 Лайфстайл	NTV Style (576p)	https://cdn.ntv.ru/th_style/playlist.m3u8
-Лайфстайл	TLC (Russia) (1080p)	http://217.113.17.129/Tlc/index.m3u8
 Лайфстайл	Zdorovoe TV (576p)	http://31.148.48.15/Zdorovoe_TV/index.m3u8
 Лайфстайл	Zhivi! (1080p)	http://31.148.48.15/Zhivi/index.m3u8
 Музыка	15+ Music (1080p)	https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8
@@ -106,7 +105,6 @@
 Общие	Afontovo	https://stream.afontovo.ru/hd.m3u8
 Общие	Channel 4 (Russia) (1080p)	https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
 Общие	Channel One (Russia) (1080p)	http://31.148.48.15/Pervii_kanal_HD/index.m3u8
-Общие	City Eden TV [Not 24/7]	https://cityeden.catcast.tv/content/34246/index.m3u8
 Общие	Gorodskoy telekanal (720p)	https://gtk.tv/hls/gtyar.m3u8
 Общие	Kongress TV (1080p)	https://live-3.otcnet.ru/congresstv/index.m3u8
 Общие	Kuban 24 (480p) [Geo-blocked]	http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
@@ -135,7 +133,6 @@
 Развлекательные	2x2 (576p)	http://176.118.197.101/2x2/index.m3u8
 Развлекательные	Channel 8 (Russia) (576p)	http://45.11.139.43:8555/8kanal/index.m3u8
 Развлекательные	Che! (576p)	http://31.148.48.15/Che/index.m3u8
-Развлекательные	Discovery Channel (Russia) (1080p)	http://217.113.17.129/Discovery/index.m3u8
 Развлекательные	India (576p)	http://31.148.48.15/Zee_TV_Russia/index.m3u8
 Развлекательные	Poehali! (1080p)	http://31.148.48.15/Poehali/index.m3u8
 Развлекательные	TNT (Russia) (576p)	http://176.118.197.101/THT/index.m3u8
@@ -165,6 +162,7 @@
 Без категории	like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Culture",Russia-K (576p)	https://streaming.televizor-24-tochka.ru/live/9.m3u8
 Без категории	like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",Channel 5 (Russia) (576p)	https://streaming.televizor-24-tochka.ru/live/8.m3u8
 Без категории	like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Lifestyle",Domashniy (576p)	https://streaming.televizor-24-tochka.ru/live/17.m3u8
+Без категории	like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)" group-title="General",Rossiya 1 Vainah (576i)	https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
 Без категории	NTV Law (576p)	https://cdn.ntv.ru/th_pravo/playlist.m3u8
 Без категории	Pro Lyubov (1080p)	http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
 Без категории	RZD TV (1080p) [Geo-blocked]	http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
