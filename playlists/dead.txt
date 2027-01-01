@@ -89,7 +89,6 @@
 Музыка	Radio Shanson (720p) [Not 24/7]	http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
 Музыка	SONGTV Russia	https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 Музыка	Verba (720p) [Geo-blocked]	https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
-Музыка	VIVA Russia (1080p)	https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 Мультфильмы	Detvora+ (1080p)	https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 Мультфильмы	FAN (1080p)	http://31.148.48.15/Fan/index.m3u8
 Мультфильмы	Solnce (576p)	http://31.148.48.15/Solnce/index.m3u8
@@ -147,7 +146,6 @@
 Сериалы	Velvet. Mentovskiye Serialy (1080p)	https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8
 Спорт	Boks TV (720p)	http://31.148.48.15/Boks_TV/index.m3u8
 Спорт	Extreme Sports Channel (576p)	http://46.32.176.50/extremesport/index.m3u8
-Спорт	FightBox Rossiya	http://194.213.121.1:4321/udp/228.0.0.229:1234
 Спорт	KHL (720p)	http://31.148.48.15/KHL_TV/index.m3u8
 Спорт	Match! Arena (720p)	http://31.148.48.15/Match_Arena_HD/index.m3u8
 Спорт	Match! Boets (576p)	http://31.148.48.15/Match_Boec/index.m3u8
