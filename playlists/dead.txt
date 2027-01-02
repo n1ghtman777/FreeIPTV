@@ -17,7 +17,6 @@
 Документальные	365 days TV (576p)	http://31.148.48.15/365_dney/index.m3u8
 Документальные	City Eden KinoDok [Not 24/7]	https://cityeden.catcast.tv/content/38354/index.m3u8
 Документальные	Istoriya (576p)	http://31.148.48.15/Istoriya/index.m3u8
-Документальные	National Geographic (Russia) (1080p)	http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 Документальные	National Geographic Wild (Russia) HD	http://178.76.68.60:7442/50/mpegts
 Документальные	Nauka (1080p)	http://31.148.48.15/Nauka_2.0/index.m3u8
 Документальные	TERRA (720p)	http://31.148.48.15/Terra_HD/index.m3u8
@@ -107,6 +106,7 @@
 Образование	Doctor (1080p)	http://31.148.48.15/Doktor/index.m3u8
 Образование	English Class (1080p)	http://31.148.48.15/English_club_TV_HD/index.m3u8
 Образование	Kto est kto (576p)	http://31.148.48.15/Kto_est_kto/index.m3u8
+Общие	6 TV Gorlovka (720p) [Geo-blocked]	http://91.214.48.158:4022/udp/224.2.2.4:10000
 Общие	Afontovo	https://stream.afontovo.ru/hd.m3u8
 Общие	Channel 4 (Russia) (1080p)	https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
 Общие	Channel One (Russia) (1080p)	http://31.148.48.15/Pervii_kanal_HD/index.m3u8
@@ -161,6 +161,7 @@
 Спорт	Match! Igra (720p)	http://31.148.48.15/Match_Igra_HD/index.m3u8
 Спорт	Match! Strana (720p)	http://31.148.48.15/Match_Strana/index.m3u8
 Спорт	Russian Extreme (576p)	http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
+Спорт	Sportivnyy (1080p)	https://live-3.otcnet.ru/sportivny/index.m3u8
 Спорт	Start Triumf (1080p)	https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 Спорт	Vital Drive	https://autopilot.catcast.tv/content/37909/index.m3u8
 Без категории	Bober (576p)	http://88.212.15.50/live/test_bober/playlist.m3u8
